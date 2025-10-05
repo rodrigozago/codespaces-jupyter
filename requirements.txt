@@ -1,5 +1,6 @@
 ipywidgets
 matplotlib
+seaborn
 jupyter
 ipykernel
 requests
